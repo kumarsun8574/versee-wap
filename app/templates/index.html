@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} - Digital Library</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>World of Books</h1>
+    </header>
+    <main>
+        <div class="book-grid">
+            {% for book in books %}
+            <div class="book-card">
+                <a href="{{ url_for('book', book_id=book.id) }}">
+                    <img src="{{ book.cover_image_url }}" alt="Cover of {{ book.title }}">
+                    <h2>{{ book.title }}</h2>
+                    <p>{{ book.author }}</p>
+                </a>
+            </div>
+            {% endfor %}
+        </div>
+    </main>
+</body>
+</html>

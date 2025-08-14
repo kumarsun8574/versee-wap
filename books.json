@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "year": 1813,
+        "cover_image_url": "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg"
+    },
+    {
+        "id": 2,
+        "title": "Moby Dick; Or, The Whale",
+        "author": "Herman Melville",
+        "year": 1851,
+        "cover_image_url": "https://www.gutenberg.org/cache/epub/2701/pg2701.cover.medium.jpg"
+    },
+    {
+        "id": 3,
+        "title": "The Adventures of Sherlock Holmes",
+        "author": "Arthur Conan Doyle",
+        "year": 1892,
+        "cover_image_url": "https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg"
+    }
+]
